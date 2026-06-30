@@ -1,0 +1,15 @@
+# Ignore secret configuration
+src/main/resources/config.properties
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Build output
+build/
+bin/
+target/
+
+# Logs
+*.log
